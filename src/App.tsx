@@ -64,9 +64,14 @@ const Hero = () => (
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, ease: [0.4, 0, 0.2, 1] }}
       >
-        <Badge variant="outline" className="text-white border-white/30 px-4 py-1 mb-6 text-sm tracking-widest uppercase font-mono">
-          Etableret 2014 — Innovativt håndværk
-        </Badge>
+        <div className="flex flex-col items-center mb-8">
+          <div className="bg-white/95 backdrop-blur-md p-6 rounded-none shadow-2xl mb-6 border border-white/20">
+            <img src="/company_logo.png" alt="Hartmann logo" className="h-16 md:h-24 w-auto object-contain" />
+          </div>
+          <Badge variant="outline" className="text-white border-white/30 px-4 py-1 text-sm tracking-widest uppercase font-mono bg-black/20 backdrop-blur-sm">
+            Etableret 2014 — Hartmann
+          </Badge>
+        </div>
         <h1 className="text-5xl md:text-8xl text-white mb-8 leading-[1.1]">
           Vi bygger for <span className="italic font-serif">generationer</span>
         </h1>
