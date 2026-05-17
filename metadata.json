@@ -1,0 +1,8 @@
+{
+  "name": "Murerfirma Hartmann",
+  "description": "En personlig og gennemsigtig murerhjemmeside med fokus på innovativt håndværk, direkte kontakt til mester og kun 5-stjernede anmeldelser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
